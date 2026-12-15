@@ -82,7 +82,7 @@
     const MOD_MATCH = {
         muzzle: /^(Compensator|Muzzle Brake|Silencer|Extended Barrel)/, smuzzle: /^Shotgun (Choke|Silencer)/,
         under: /(Angled|Vertical|Horizontal) Grip/, lmag: /^Extended Light Mag/, mmag: /^Extended Medium Mag/,
-        smag: /^Extended Shotgun Mag/, stock: /(Stock$|^Kinetic Converter)/
+        smag: /^Extended Shotgun Mag/, stock: /(Stock(?: I{1,3})?$|^Kinetic Converter)/
     };
 
     const ROMAN = C.ROMANS;
